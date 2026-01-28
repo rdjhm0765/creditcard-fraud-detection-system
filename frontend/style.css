@@ -1,0 +1,120 @@
+/* ===== GLOBAL ===== */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px;
+    text-align: center;
+    transition: background 0.5s, color 0.5s;
+}
+
+/* ===== LIGHT MODE ===== */
+body.light {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+}
+
+/* ===== DARK MODE ===== */
+body.dark {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #f1f5f9;
+}
+
+/* ===== TOGGLE ===== */
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    font-size: 22px;
+    cursor: pointer;
+    background: rgba(255,255,255,0.2);
+    padding: 12px;
+    border-radius: 50%;
+    transition: transform 0.3s;
+}
+.theme-toggle:hover {
+    transform: rotate(20deg) scale(1.1);
+}
+
+/* ===== FORM ===== */
+form {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    display: inline-block;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+input {
+    display: block;
+    margin: 12px auto;
+    padding: 12px;
+    width: 260px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+input:focus {
+    box-shadow: 0 0 0 3px rgba(255,255,255,0.3);
+}
+
+/* ===== BUTTON ===== */
+button {
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #22c55e, #16a34a);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* ===== SPINNER ===== */
+.spinner {
+    margin: 25px auto;
+    width: 45px;
+    height: 45px;
+    border: 5px solid rgba(255,255,255,0.3);
+    border-top: 5px solid #22c55e;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+.hidden {
+    display: none;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* ===== RESULT ===== */
+#result {
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+/* Fraud animation */
+.fraud {
+    color: #ff4d4d;
+    animation: pulse 1s infinite;
+}
+
+.safe {
+    color: #22c55e;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+}
